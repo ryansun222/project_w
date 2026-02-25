@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores and andriod/OS metadata
+.godot/
+.nomedia
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_credentials.cfg
+*.tmp
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# thumbnails and video/audio thumbnails
+Thumbs.db
+ehthumbs.db
+
+# for mac users
+.DS_Store
+
+# IDEs
+.vscode/
